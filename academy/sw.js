@@ -1,4 +1,4 @@
-const CACHE = 'amrtv-academy-v1'
+const CACHE = 'amrtv-academy-v2'
 const SHELL = [
   './',
   './index.html',
