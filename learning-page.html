@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>من الأجناس للمقام — صفحة تعليمية تجريبية | AMR TV</title>
+<meta name="description" content="صفحة تعليمية تجريبية بقالب AMR TV: فكرة واحدة، خريطة فكرة، مثال، وثلاثة أسئلة استدعاء — لبناء مقام من جدول الأجناس.">
+<meta name="theme-color" content="#0b0b0e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0b0e; --card:#14141a; --card2:#1b1b23; --line:#272732;
+  --text:#f4f4f6; --muted:#a3a3b0; --red:#e11d2a; --red-soft:#ff3b47;
+  --radius:16px; --max:820px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:"Noto Kufi Arabic","Segoe UI",system-ui,-apple-system,sans-serif;
+  line-height:1.9;font-size:16.5px;
+}
+a{color:var(--red-soft);text-decoration:none;border-bottom:1px solid rgba(255,59,71,.35)}
+a:hover{border-bottom-color:var(--red-soft)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 18px}
+header.top{
+  position:sticky;top:0;z-index:20;background:rgba(11,11,14,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.top-in{display:flex;align-items:center;gap:12px;padding:10px 18px;max-width:var(--max);margin:0 auto}
+.brand{display:flex;flex-direction:column;line-height:1.15;border:0}
+.brand b{font-size:16px;letter-spacing:.5px}
+.brand span{font-size:10.5px;color:var(--red-soft)}
+.top nav{margin-inline-start:auto;display:flex;gap:6px}
+.top nav a{font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.top nav a:hover{color:var(--text);border-color:var(--red)}
+.trial{font-size:11.5px;color:var(--muted);border:1px dashed var(--line);border-radius:999px;padding:3px 10px}
+h1{font-size:clamp(24px,5vw,36px);line-height:1.4;margin:26px 0 8px}
+.meta{color:var(--muted);font-size:13.5px;margin:0 0 4px}
+.tag{display:inline-block;font-size:12px;color:var(--red-soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px;margin:18px 0 0}
+.oneline{
+  margin:22px 0 0;padding:18px 20px;border:1px solid var(--line);border-inline-start:4px solid var(--red);
+  border-radius:12px;background:linear-gradient(180deg,#15151b,#111116);
+}
+.oneline b{display:block;font-size:12px;color:var(--red-soft);letter-spacing:.3px;margin-bottom:6px}
+.oneline p{margin:0;font-size:clamp(18px,3.4vw,22px);line-height:1.65;font-weight:600}
+section{padding:30px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h2{font-size:clamp(19px,3.6vw,24px);margin:0 0 6px}
+h2 small{display:block;font-size:13px;color:var(--muted);font-weight:400;margin-top:4px}
+h3{font-size:17px;margin:24px 0 6px;color:#fff}
+p{margin:0 0 12px}
+.muted{color:var(--muted)}
+/* mind map */
+figure.map{margin:18px 0 0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+figure.map svg{width:100%;height:auto;display:block}
+figure.map svg text{font-family:"Noto Kufi Arabic",system-ui,sans-serif}
+figcaption{color:var(--muted);font-size:13px;margin-top:10px;text-align:center}
+.maplist{display:none;margin:0;padding-inline-start:20px}
+.maplist li{margin-bottom:8px}
+.maplist b{color:#fff}
+/* table */
+.tbl{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+.tbl th,.tbl td{border:1px solid var(--line);padding:9px 12px;text-align:right}
+.tbl th{background:var(--card2);font-size:13.5px;color:#fff}
+.tbl td:first-child{white-space:nowrap}
+code{background:#1d1d25;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:15px;font-family:ui-monospace,Menlo,Consolas,monospace;direction:ltr;display:inline-block}
+/* steps */
+ol.steps{padding-inline-start:22px}
+ol.steps li{margin-bottom:8px}
+/* evidence cards */
+.ev{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0}
+.ev b{color:#fff}
+.ev p{margin:6px 0 0;font-size:15px;color:#dcdce4}
+.ev cite{display:block;margin-top:8px;font-style:normal;font-size:12.5px;color:var(--muted)}
+/* retrieval */
+details.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+details.q summary{cursor:pointer;font-weight:600;list-style:none}
+details.q summary::-webkit-details-marker{display:none}
+
+details.q .ans{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);color:#dcdce4;font-size:15.5px}
+details.q .ans b{color:#fff}
+.hint{font-size:14px;color:var(--muted);background:#111116;border:1px dashed var(--line);border-radius:10px;padding:10px 14px}
+/* sources */
+ol.src{padding-inline-start:22px;font-size:14.5px;color:#dcdce4}
+ol.src li{margin-bottom:10px}
+ol.src span{color:var(--muted);font-size:13px;display:block}
+footer.site{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:13px;text-align:center}
+@media (max-width:700px){
+  figure.map svg{display:none}
+  .maplist{display:block}
+  body{font-size:16px}
+}
+@media print{
+  header.top,footer.site{display:none}
+  body{background:#fff;color:#111}
+  .oneline,.ev,details.q,figure.map{background:#fff;border-color:#bbb}
+  .oneline p,.ev b,.ev p,h3{color:#111}
+  details.q .ans{color:#111}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="/"><b>AMR TV</b><span>قناة المواهب والحكايات</span></a>
+    <nav>
+      <a href="/academy/">الأكاديمية</a>
+      <a href="/">الرئيسية</a>
+    </nav>
+    <span class="trial">صفحة تجريبية</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <span class="tag">الموسيقى · قالب صفحة تعليمية</span>
+  <h1>من الأجناس للمقام: تبنيه في دقيقتين</h1>
+  <p class="meta">بقلم عمرو ممدوح · ٧ دقايق قراءة · صفحة تجريبية للمراجعة، مش مقال نهائي</p>
+
+  <div class="oneline">
+    <b>الفكرة في سطر واحد</b>
+    <p>كل مقام — شرقي أو غربي — جنسان بينهم فاصل. تعرف رمز الجنسين، وتعرف الفاصل، تبقى بنيت المقام.</p>
+  </div>
+
+  <section>
+    <h2>خريطة الفكرة<small>ست فروع. كل فرع سؤال تقدر تجاوبه لوحدك بعد ما تقفل الصفحة.</small></h2>
+
+    <figure class="map">
+      <svg viewBox="0 0 1000 600" role="img" aria-labelledby="maptitle">
+        <title id="maptitle">خريطة فكرة: بناء المقام من جدول الأجناس — ست فروع</title>
+        <g fill="none" stroke="#3a3a48" stroke-width="2.5">
+          <path d="M620 300 C675 300 665 90 720 90"/>
+          <path d="M620 300 C675 300 665 300 720 300"/>
+          <path d="M620 300 C675 300 665 510 720 510"/>
+          <path d="M380 300 C325 300 335 90 280 90"/>
+          <path d="M380 300 C325 300 335 300 280 300"/>
+          <path d="M380 300 C325 300 335 510 280 510"/>
+        </g>
+
+        <rect x="378" y="252" width="244" height="96" rx="18" fill="#e11d2a"/>
+        <text x="500" y="292" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">بناء المقام</text>
+        <text x="500" y="322" text-anchor="middle" fill="#ffe1e3" font-size="14">جنسان + فاصل</text>
+
+        <g fill="#1b1b23" stroke="#33333f" stroke-width="2">
+          <rect x="720" y="48" width="250" height="84" rx="14"/>
+          <rect x="720" y="258" width="250" height="84" rx="14"/>
+          <rect x="720" y="468" width="250" height="84" rx="14"/>
+          <rect x="30" y="48" width="250" height="84" rx="14"/>
+          <rect x="30" y="258" width="250" height="84" rx="14"/>
+          <rect x="30" y="468" width="250" height="84" rx="14"/>
+        </g>
+
+        <g text-anchor="middle" fill="#f4f4f6">
+          <text x="845" y="82" font-size="18" font-weight="700">١ · الجنس</text>
+          <text x="845" y="110" font-size="13.5" fill="#a3a3b0">٤ درجات = ربع أوكتاف</text>
+
+          <text x="845" y="292" font-size="18" font-weight="700">٢ · الرموز</text>
+          <text x="845" y="320" font-size="13" fill="#a3a3b0">تون · نص تون · تلات أرباع · تون ونص</text>
+
+          <text x="845" y="502" font-size="18" font-weight="700">٣ · الوصل</text>
+          <text x="845" y="530" font-size="13.5" fill="#a3a3b0">جنسان ورا بعض</text>
+
+          <text x="155" y="82" font-size="18" font-weight="700">٤ · الفاصل</text>
+          <text x="155" y="110" font-size="13.5" fill="#a3a3b0">تون · نص تون · متصل</text>
+
+          <text x="155" y="292" font-size="18" font-weight="700">٥ · الجذور</text>
+          <text x="155" y="320" font-size="13.5" fill="#a3a3b0">١٢ درجة تبدأ منها</text>
+
+          <text x="155" y="502" font-size="18" font-weight="700">٦ · الحصيلة</text>
+          <text x="155" y="530" font-size="13.5" fill="#a3a3b0">١٤٧٤٥٦ تركيبة</text>
+        </g>
+      </svg>
+
+      <ol class="maplist">
+        <li><b>الجنس</b> — أربع درجات صوت بتكوّن ربع أوكتاف.</li>
+        <li><b>الرموز</b> — أربع رموز: تون كامل، نص تون، تلات أرباع التون، وتون ونص.</li>
+        <li><b>الوصل</b> — جنسان ورا بعض: سُفلي وفوقي.</li>
+        <li><b>الفاصل</b> — بين الجنسين: تون، أو نص تون، أو متصل.</li>
+        <li><b>الجذور</b> — ١٢ درجة، والمقام الواحد بيتصور على أي واحدة فيهم.</li>
+        <li><b>الحصيلة</b> — ٦٤ جنس، والتركيبات كلها <span dir="ltr">٦٤×٦٤×٣×١٢</span> = ١٤٧٤٥٦.</li>
+      </ol>
+      <figcaption>اقرا الخريطة مرة واحدة، وبعدين اقفل الصفحة وحاول ترسمها على ورق. لو افتكرت ست فروع، يبقى الفكرة ثبتت.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>الشرح<small>كل جزء صغير، وبيرجع للخريطة.</small></h2>
+
+    <h3>١. الجنس إيه؟</h3>
+    <p>الجنس أربع درجات صوت ورا بعض، بتكوّن ربع أوكتاف. زي السلم الصغير أو الكبير: أول أربع درجات منهم هي جنس، والخمسة اللي بعدهم جنس تاني.</p>
+    <p>وبنكتبه بحروف مش بأسماء، عشان الأجناس والمقامات ليها أكتر من اسم في الكتب. الحروف بتخليك شايف المسافات على طول.</p>
+
+    <h3>٢. رموز الجدول</h3>
+    <table class="tbl">
+      <thead><tr><th>الرمز</th><th>معناه</th><th>مثال</th></tr></thead>
+      <tbody>
+        <tr><td><code>w</code></td><td>تون كامل</td><td>دو ← ري</td></tr>
+        <tr><td><code>h</code></td><td>نص تون</td><td>مي ← فا</td></tr>
+        <tr><td><code>r</code></td><td>تلات أرباع التون (الربع التون جوه)</td><td>ري ← مي نصف بيمول</td></tr>
+        <tr><td><code>3</code></td><td>تون ونص</td><td>مي بيمول ← فا دييز</td></tr>
+      </tbody>
+    </table>
+    <p class="muted">الأربع رموز دول هما كل حاجة محتاجها. أي جنس = تلاتة رموز ورا بعض.</p>
+
+    <h3>٣. قاعدة الوصل</h3>
+    <p>المقام = جنس سُفلي + فاصل + جنس فوقي. الفاصل واحد من تلاتة: <b>تون</b>، أو <b>نص تون</b>، أو <b>متصل</b> (صفر مسافة). مفيش فاصل رابع.</p>
+
+    <h3>٤. من الجنس للمقام — أربع خطوات</h3>
+    <ol class="steps">
+      <li>اختار الجنس السُفلي واكتب رموزه.</li>
+      <li>اختار الفاصل: تون، نص تون، أو متصل.</li>
+      <li>اختار الجنس الفوقي واكتب رموزه ورا الفاصل.</li>
+      <li>اقرأ السبعة رموز بالترتيب على أي جذر من الـ١٢ — ده المقام.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>مثال محدد: بياتي على الري</h2>
+    <p>البياتي جنسه السُفلي <code>r r w</code>، والجنس الفوقي بتاعه نهاوند <code>w h w</code>، والفاصل بينهم <b>متصل</b> — يعني الجنس التاني بيبدأ من نفس درجة آخر الجنس الأول، من غير أي مسافة زيادة.</p>
+    <table class="tbl">
+      <thead><tr><th>#</th><th>الدرجة</th><th>المسافة من اللي قبلها</th><th>الجزء</th></tr></thead>
+      <tbody>
+        <tr><td>١</td><td>ري</td><td>—</td><td>سُفلي</td></tr>
+        <tr><td>٢</td><td>مي نصف بيمول</td><td><code>r</code> = تلات أرباع التون</td><td>سُفلي</td></tr>
+        <tr><td>٣</td><td>فا</td><td><code>r</code> = ٣/٤ تون</td><td>سُفلي</td></tr>
+        <tr><td>٤</td><td>صول</td><td><code>w</code> = تون</td><td>آخر درجة في السُفلي</td></tr>
+        <tr><td>٥</td><td>لا</td><td><code>w</code> = تون</td><td>فوقي</td></tr>
+        <tr><td>٦</td><td>سي بيمول</td><td><code>h</code> = نص تون</td><td>فوقي</td></tr>
+        <tr><td>٧</td><td>دو</td><td><code>w</code> = تون</td><td>فوقي</td></tr>
+        <tr><td>٨</td><td>ري</td><td><code>w</code> = تون</td><td>قفل الأوكتاف</td></tr>
+      </tbody>
+    </table>
+    <p class="muted">الحساب: الجنس السُفلي (<code>r r w</code>) = ٢٫٥ تون، والجنس الفوقي (<code>w h w</code>) = ٢٫٥ تون، وقفل الأوكتاف (<code>w</code>) = ١ تون. المجموع ٦ تون = أوكتاف. لو مجموعك طلع غير كده، يبقى فيه مسافة غلط.</p>
+    <h3>جرّبها دلوقتي على الكيبورد</h3>
+    <p>اضغط: <b>ري</b>، <b>مي نصف بيمول</b>، <b>فا</b>، <b>صول</b>، <b>لا</b>، <b>سي بيمول</b>، <b>دو</b>، <b>ري</b>. أول أربع نغمات هتحس إنهم «قاعدين» مع بعض — ده الجنس السُفلي. لما تطلع من صول لفوق، الإحساس بيتغير — ده الجنس الفوقي.</p>
+    <p class="muted">ده تمرين سمع، مش استنتاج من البحث. المصادر في آخر الصفحة كلها عن طريقة العرض والحفظ، والموسيقى نفسها من جدول الأجناس.</p>
+  </section>
+
+  <section>
+    <h2>طيب هحفظ من أول قراءة؟<small>لأ. وده مش رأي، ده اللي الأبحاث بتقوله.</small></h2>
+    <p>مفيش دليل إن قراءة واحدة بتحفظ. اللي بيحصل إن أول قراءة بتديك <b>إحساس بالفهم</b> — وبعد يومين بتلاقي نفسك مش فاكر. ده اسمه وهم الطلاقة، وهو أخطر حاجة في المذاكرة لأنه بيخليك تفتكر إنك خلصت.</p>
+
+    <div class="ev">
+      <b>إعادة القراءة مش بتحسن النتيجة</b>
+      <p>أربع تجارب على فصول كتب ومقالات، بنفس وقت المذاكرة: إعادة القراءة مش بتحسن الدرجات في الاختبارات إلا في حالات قليلة.</p>
+      <cite>Callender &amp; McDaniel 2009 — Contemporary Educational Psychology 34(1): 30–41</cite>
+    </div>
+
+    <div class="ev">
+      <b>اللي بتحفظ فعلًا: إنك تسأل نفسك</b>
+      <p>الاختبار الذاتي (استدعاء من الذاكرة) بيكسب إعادة القراءة. متوسط الفرق ٠٫٥٠ (مقياس d) على ١٥٩ قياس من ٦١ دراسة.</p>
+      <cite>Rowland 2014 — Psychological Bulletin 140(6): 1432–1463 — g = 0.50</cite>
+    </div>
+
+    <div class="ev">
+      <b>والمراجعة على فترات، مش في نفس اليوم</b>
+      <p>839 قياس للتباعد في 317 تجربة. والفاصل الأمثل بيكبر مع المدة اللي عايز تفتكر فيها: يوم واحد لمدة أسبوع، و٢١ يوم لمدة سنة. الفاصل الأمثل رفع الاستدعاء ٦٤٪ (d = 1.1) مقارنة بالمراجعة في نفس اليوم.</p>
+      <cite>Cepeda et al. 2006 — Psychological Bulletin 132(3): 354–380 · Cepeda et al. 2008 — Psychological Science 19(11): 1095–1102</cite>
+    </div>
+
+    <div class="ev">
+      <b>والخريطة بتنظم، مش بتحفظ لوحدها</b>
+      <p>تعليم بالخرائط الذهنية كسب التعليم التقليدي في مراجعة لـ٢١ دراسة، لكن بتباين عالي بين الدراسات (I² = 88%). يعني الخريطة نقطة بداية كويسة للاستدعاء، ومش بديل عنه.</p>
+      <cite>Asia Pacific Education Review 2023 — 21 studies, SMD = 0.99</cite>
+    </div>
+
+    <p><b>الخلاصة:</b> الفهم بيحصل في القراءة، والحفظ بيحصل في الاستدعاء بعد فترة. الصفحة دي متصممة على الأساس ده: فكرة واحدة، خريطة تنظمها، وأسئلة تستدعي بيها.</p>
+  </section>
+
+  <section>
+    <h2>٣ أسئلة استدعاء<small>جاوب بصوت عالي قبل ما تفتح الإجابة.</small></h2>
+
+    <details class="q">
+      <summary>١. ايه هو الجنس، وكام درجة فيه؟</summary>
+      <div class="ans">أربع درجات صوت ورا بعض، بيكوّنوا ربع أوكتاف. وبيتكتب برموز مش بأسماء عشان الأسماء بتختلف بين الكتب.</div>
+    </details>
+
+    <details class="q">
+      <summary>٢. ايه الفواصل المسموحة بين الجنسين؟ وكام واحد؟</summary>
+      <div class="ans">تلاتة بس: <b>تون</b>، <b>نص تون</b>، أو <b>متصل</b> (صفر). مفيش فاصل رابع.</div>
+    </details>
+
+    <details class="q">
+      <summary>٣. من فين بييجي رقم ١٤٧٤٥٦؟</summary>
+      <div class="ans"><span dir="ltr">٦٤×٦٤ = ٤٠٩٦</span> زوج، <span dir="ltr">×٣</span> فواصل = <span dir="ltr">١٢٢٨٨</span> هيكل، <span dir="ltr">×١٢</span> جذر = <b>١٤٧٤٥٦</b> تركيبة. الرقم عدد تركيبات ممكنة، مش عدد مقامات مستخدمة.</div>
+    </details>
+
+    <p class="hint">لو جاوبت التلاتة من غير ما تفتح، الصفحة دي اشتغلت. لو جاوبت واحد أو اتنين، ارجع للخريطة بس — مش للمقال كله.</p>
+  </section>
+
+  <section>
+    <h2>كروت مراجعة متباعدة<small>ده الجزء اللي بيحوّل الفهم لحفظ.</small></h2>
+    <p>كل فكرة = كارت واحد. السؤال على وش الكارت، الإجابة على ضهره. والمراجعة على فترات متزايدة:</p>
+    <table class="tbl">
+      <thead><tr><th>المراجعة</th><th>امتى</th><th>الهدف</th></tr></thead>
+      <tbody>
+        <tr><td>الأولى</td><td>بعد يوم</td><td>تثبيت أول</td></tr>
+        <tr><td>التانية</td><td>بعد ٣ أيام</td><td>استدعاء من غير مساعدة</td></tr>
+        <tr><td>التالتة</td><td>بعد أسبوع</td><td>الفكرة لسه موجودة؟</td></tr>
+        <tr><td>الرابعة</td><td>بعد ٣ أسابيع</td><td>حفظ طويل المدى</td></tr>
+      </tbody>
+    </table>
+    <p class="muted">الجدول ده <b>استنتاج عملي</b> من إن الفاصل الأمثل بيكبر مع مدة التذكر (Cepeda 2008)، مش جدول منصوص عليه في البحث.</p>
+    <h3>الكروت الجاهزة من الصفحة دي</h3>
+    <ol>
+      <li><b>وش:</b> الجنس كام درجة؟ <b>ضهر:</b> أربع درجات = ربع أوكتاف.</li>
+      <li><b>وش:</b> الفواصل المسموحة بين الجنسين؟ <b>ضهر:</b> تون، نص تون، متصل.</li>
+      <li><b>وش:</b> ١٤٧٤٥٦ بيتحسب إزاي؟ <b>ضهر:</b> <span dir="ltr">٦٤×٦٤×٣×١٢</span>.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>المصادر<small>اللي اتقرا فعلًا، وكل رقم في الصفحة راجع له.</small></h2>
+    <ol class="src">
+      <li><a href="https://doi.org/10.1177/1529100612453266" target="_blank" rel="noopener">Dunlosky et al. 2013 — Improving Students’ Learning With Effective Learning Techniques</a><span>Psychological Science in the Public Interest 14(1): 4–58 — تقييم ١٠ استراتيجيات: عالي للاستدعاء والتباعد، منخفض لإعادة القراءة والتظليل والتلخيص.</span></li>
+      <li><a href="https://doi.org/10.1037/a0037559" target="_blank" rel="noopener">Rowland 2014 — The Effect of Testing Versus Restudy on Retention</a><span>Psychological Bulletin 140(6): 1432–1463 — g = 0.50 (CI 0.42–0.58)، 159 قياس من 61 دراسة.</span></li>
+      <li><a href="https://doi.org/10.1037/0033-2909.132.3.354" target="_blank" rel="noopener">Cepeda et al. 2006 — Distributed Practice in Verbal Recall Tasks</a><span>Psychological Bulletin 132(3): 354–380 — 839 قياس، 317 تجربة، 184 مقال.</span></li>
+      <li><a href="https://doi.org/10.1111/j.1467-9280.2008.02209.x" target="_blank" rel="noopener">Cepeda et al. 2008 — Spacing Effects in Learning</a><span>Psychological Science 19(11): 1095–1102 — 1,354 مشارك، الفاصل الأمثل ١/١١/٢١/٢١ يوم لفترات ٧/٣٥/٧٠/٣٥٠ يوم، و+٦٤٪ في الاستدعاء (d = 1.1).</span></li>
+      <li><a href="https://doi.org/10.1016/j.cedpsych.2008.07.001" target="_blank" rel="noopener">Callender &amp; McDaniel 2009 — The Limited Benefits of Rereading Educational Texts</a><span>Contemporary Educational Psychology 34(1): 30–41 — أربع تجارب، إعادة القراءة مازادتش النتيجة في معظم القياسات.</span></li>
+      <li><a href="https://doi.org/10.1007/s12564-022-09746-9" target="_blank" rel="noopener">Mind mapping-based instruction meta-analysis 2023</a><span>Asia Pacific Education Review 24: 303–317 — 21 دراسة، SMD = 0.99 (CI 0.68–1.31)، I² = 88%.</span></li>
+      <li><a href="https://doi.org/10.3102/00346543076003413" target="_blank" rel="noopener">Nesbit &amp; Adesope 2006 — Learning With Concept and Knowledge Maps</a><span>Review of Educational Research 76(3): 413–448 — 55 دراسة، g = 0.60؛ بناء الخريطة 0.82 مقابل قراءتها 0.37.</span></li>
+      <li><a href="https://doi.org/10.1111/jcal.12197" target="_blank" rel="noopener">Mayer 2017 — Using Multimedia for e-Learning</a><span>Journal of Computer Assisted Learning — مبدأ الوسائط: كلام + صور أفضل من كلام لوحده، d = 1.67 على خمس مقارنات.</span></li>
+      <li><a href="https://doi.org/10.1016/j.edurev.2025.100730" target="_blank" rel="noopener">Meta-analysis of Mayer’s multimedia corpus 2025</a><span>Educational Research Review — 591 قياس، المتوسط العام g = 0.37؛ أقوى أثر لـ«نص + رسم توضيحي».</span></li>
+      <li><a href="https://doi.org/10.1371/journal.pone.0120644" target="_blank" rel="noopener">Murre &amp; Dros 2015 — Replication and Analysis of Ebbinghaus’ Forgetting Curve</a><span>PLOS ONE 10(7): e0120644 — منحنى النسيان اتعاد بنجاح: النسيان بيبدأ من أول ساعات وأيام.</span></li>
+    </ol>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    AMR TV — قناة المواهب والحكايات · عمرو ممدوح اسماعيل<br>
+    صفحة تجريبية لقالب الصفحات التعليمية · <a href="/academy/">الأكاديمية</a>
+  </div>
+</footer>
+
+</body>
+</html>
